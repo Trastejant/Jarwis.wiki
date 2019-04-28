@@ -1,5 +1,14 @@
 # Modulo principal de Jarwis
 
+## Indice 
+
+1. Descripción
+2. Funcionalidades
+3. Esquemático
+4. Montaje
+   4.1. Cara Frontal
+   4.2. Cara Trasera
+
 ## Descripción
 
 El módulo principal de Jarwis cuenta con sensores y actuadores que permiten monitorizar distintos parámetros del ambiente y en consecuencia realizar algunas acciones, cómo encender elementos alimentados a 5V, activar una luz que permita ver cuando la luz ambiental no lo permita, mostrar información en su pantalla, o activar alertas acústicas en determinadas situaciones. 
@@ -68,3 +77,39 @@ La PCB tiene componentes por ambas caras, en la cara frontal se ubican los eleme
 
 ### Cara trasera
 ![Cara Trasera](https://github.com/crakernano/Jarwis/blob/master/Modulos/jarwis/jarwis_back.png)
+
+----------------------------------------------------
+|Componente |  Part  |  Ref  | Valor   | Footprint |
+|-----------|--------|-------|---------|-----------|
+|Sensor de humedad y temperatura |DHT12|U106|DHT12|DHT12|
+|ESP8266 ESP-12E |ESP-12E|	U107|	ESP-12E|
+|RGB LED with integrated controller|WS2812B|D106||WS2812B|LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm|
+|RGB LED with integrated controller|WS2812B|D107||WS2812B|LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm|
+|Resistor|R|R121|1K|0805|
+|Resistor|R|R3|1K|0805|
+|Resistor|R|R2|500Ohm|0805|
+|Resistor|R|R111|--|0805|
+|Resistor|R|R104|--|0805|
+|Resistor|R|R112|--|0805|
+|Resistor|R|R107|--|0805|
+|Resistor|R|R106|--|0805|
+|Resistor|R|R113|--|0805|
+|Capacitor|C|C107|--|0805|
+|Capacitor|C|C101|--|0805|
+|Capacitor|C|C102|--|0805|
+|Capacitor|C|C103|--|0805|
+|Diode Schottky|D|D104|--|0805|
+|Diode |1N47xxA|D1|1N4733AW-TP|0805|
+|Didoe|D|D101|--|0805|
+|Transistor P-MOSFET |Q_PMOS_DGS|Q103|ZXMP6A13FTA|SOT-23_Handsoldering|
+|NPN Transistor|BC850W|Q101|BC850W|SOT-323_SC-70|
+|N-channel MOSFET|MMBF170|Q102|MMBF170|SOT-23|
+|Linear Regulator, 3.3V|LM1117-3.3|U101|LM1117-3.3|SOT-223-3|
+|Li-Po charge |	MCP73831-2-OT|	U103|MCP73831-2-OT|SOT-23-5|
+|battery capacity monitoring|TSSOP-8|DS2745U|U1|DS2745U	TSSOP-8_3x3mm_P0.65mm|
+|Push button switch|SW_Push|SW104|PROG|	SW_Tactile_SPST_Angled_PTS645Vx31-2LFS|
+|Push button switch|SW_Push|SW105|RESET|SW_Tactile_SPST_Angled_PTS645Vx31-2LFS|
+
+
+_Nota: El jumper JP101 permite el modo de bajo consumo si se cierra mediante una soldadura._
+
